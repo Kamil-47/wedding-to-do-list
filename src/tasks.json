@@ -1,0 +1,329 @@
+{
+  "tasks": 
+  [
+    {
+      "id": 1,
+      "title": "Kupienie zaproszeń",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 2,
+      "title": "Rezerwacja sali weselnej",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 3,
+      "title": "Zamówienie sukni ślubnej",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 4,
+      "title": "Zakup garnituru dla pana młodego",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 5,
+      "title": "Wybór daty ślubu",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 6,
+      "title": "Ustalenie listy gości",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 7,
+      "title": "Wybór motywu przewodniego wesela",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 8,
+      "title": "Zamówienie tortu weselnego",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 9,
+      "title": "Dekoracje sali weselnej",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 10,
+      "title": "Organizacja transportu dla gości",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 11,
+      "title": "Zamówienie oprawy muzycznej",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 12,
+      "title": "Wybór menu na wesele",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 13,
+      "title": "Rezerwacja fotografa i kamerzysty",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 14,
+      "title": "Przygotowanie pierwszego tańca",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 15,
+      "title": "Zaplanowanie podróży poślubnej",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 16,
+      "title": "Wybór obrączek ślubnych",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 17,
+      "title": "Zorganizowanie próbnego makijażu",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 18,
+      "title": "Zaproszenie księdza na wesele",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 19,
+      "title": "Rezerwacja noclegu dla gości",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 20,
+      "title": "Wybór atrakcji dla dzieci",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 21,
+      "title": "Przygotowanie listy prezentów",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 22,
+      "title": "Zakup drobnych upominków dla gości",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 23,
+      "title": "Ustalenie harmonogramu wesela",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 24,
+      "title": "Wynajem samochodu do ślubu",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 25,
+      "title": "Zorganizowanie wieczoru panieńskiego",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 26,
+      "title": "Zorganizowanie wieczoru kawalerskiego",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 27,
+      "title": "Próba generalna ceremonii ślubnej",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 28,
+      "title": "Zamówienie kwiatów na ceremonię",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 29,
+      "title": "Zorganizowanie konsultacji z florystą",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 30,
+      "title": "Przygotowanie przemówień dla świadków",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 31,
+      "title": "Ustalenie szczegółów z zespołem muzycznym",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 32,
+      "title": "Stworzenie planu usadzenia gości",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 33,
+      "title": "Zorganizowanie pokazu fajerwerków",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 34,
+      "title": "Przygotowanie podziękowań dla rodziców",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 35,
+      "title": "Próba fryzury ślubnej",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 36,
+      "title": "Zakup akcesoriów ślubnych",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 37,
+      "title": "Przygotowanie dokumentów do USC",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 38,
+      "title": "Ustalenie budżetu na wesele",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 39,
+      "title": "Sprawdzenie dostępności DJ-a",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 40,
+      "title": "Zamówienie księgi gości",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 41,
+      "title": "Wybór alkoholu na wesele",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 42,
+      "title": "Ustalenie szczegółów cateringu",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 43,
+      "title": "Spotkanie z konsultantem ślubnym",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 44,
+      "title": "Zakup wstążek do dekoracji",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 45,
+      "title": "Zamówienie kartek z podziękowaniami",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 46,
+      "title": "Przygotowanie playlisty na wesele",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 47,
+      "title": "Rezerwacja fryzjera na dzień ślubu",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 48,
+      "title": "Próba generalna pierwszego tańca",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 49,
+      "title": "Rezerwacja miejsca na sesję zdjęciową",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 50,
+      "title": "Zamówienie personalizowanych dodatków",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 51,
+      "title": "Przygotowanie kart informacyjnych",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 52,
+      "title": "Sprawdzenie wszystkich rezerwacji",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 53,
+      "title": "Zorganizowanie próby zespołu muzycznego",
+      "show": true,
+      "completed": false
+    },
+    {
+      "id": 54,
+      "title": "Ustalenie dekoracji kościoła",
+      "show": true,
+      "completed": false
+    }
+  ]
+}

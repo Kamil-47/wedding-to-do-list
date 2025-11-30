@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "../../../../ZLECENIA/Woozlecenia.pl"
+    },
+    {
+      "path": "../../../react-crash-2024"
+    },
+    {
+      "path": "../../../../MyWebsite"
+    },
+    {
+      "path": "C:/xampp/htdocs/kurs/testing"
+    }
+  ],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "Woozlecenia.pl"
+  }
+}
