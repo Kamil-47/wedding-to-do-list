@@ -18,11 +18,6 @@ const Wishes = () => {
       <div className="grid grid-cols-3 max-w-7xl mx-auto max-[760px]:grid-cols-none max-[760px]:grid-rows-3 ">
         <div className="mx-2 mb-5">
           <div className="h-[300px] bg-slate-300"></div>
-          {/* <img
-          className="h-[300px] object-cover"
-          src="../public/images/wedding-invatation.png"
-          alt="zaproszenie ślubne"
-        /> */}
           <div className="flex justify-between p-[10px] ">
             <div>
               <p className="text-[14px] mb-[6px]">Boho eco wzór</p>

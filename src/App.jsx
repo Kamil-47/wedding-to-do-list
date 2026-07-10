@@ -41,16 +41,6 @@ const router = createBrowserRouter([
   },
 ]);
 
-// const router = createBrowserRouter(
-//   createRoutesFromElements(
-//     <>
-//       <Route index element={<HomePage />} />
-//       <Route path={`${startPath}/tasks`} element={<AllTasksPage />} />
-//       <Route path="*" element={<NotFoundPage />} />
-//     </>
-//   )
-// );
-
 const App = () => {
   return <RouterProvider router={router} />;
 };

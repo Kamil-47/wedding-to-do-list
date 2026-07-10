@@ -416,19 +416,3 @@ const Personalize = ({
 };
 
 export default Personalize;
-
-{
-  /* <div className="mt-6 mx-auto mb-4">
-  <p className="text-[12px] font-semibold text-body-gray ">
-    Przeciągnij tutaj
-  </p>
-</div>
-<div className="mx-auto mb-4">
-  <p className="text-[12px] text-[#97939A] ">lub</p>
-</div>
-<div className="mx-auto mb-6">
-  <button className=" px-[10px] py-[3px] border-2 border-[#F26D89] rounded-sm text-[12px] uppercase text-[#F26D89] ">
-    wgraj z komputera
-  </button>
-</div> */
-}
