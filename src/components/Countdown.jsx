@@ -33,9 +33,12 @@ const Countdown = ({ todos, completedTodos, notCompletedTodos }) => {
 
   const [backgroundPhoto, setBackgroundPhoto] = useState(() => {
     const localBackgroundPhoto = localStorage.getItem("backgroundPhoto");
-    return localBackgroundPhoto
-      ? JSON.parse(localBackgroundPhoto)
-      : BakcgroundImageDefault;
+    try {
+      const parsed = JSON.parse(localBackgroundPhoto);
+      return parsed ?? BakcgroundImageDefault;
+    } catch {
+      return BakcgroundImageDefault;
+    }
   });
   useEffect(() => {
     localStorage.setItem("backgroundPhoto", JSON.stringify(backgroundPhoto));
@@ -49,12 +52,12 @@ const Countdown = ({ todos, completedTodos, notCompletedTodos }) => {
   useEffect(() => {
     const percentage = Math.floor((completedTodos.length / todos.length) * 100);
     setProgress(percentage > 0 ? percentage : 0);
-    setTasksLeft(notCompletedTodos.length);
-  }, [todos]);
 
-  const changingNumber = tasksLeft % 10;
+    const left = notCompletedTodos.length;
+    setTasksLeft(left);
 
-  useEffect(() => {
+    const changingNumber = left % 10;
+
     setStringRemaining(() => {
       if (
         changingNumber === 2 ||
@@ -66,7 +69,7 @@ const Countdown = ({ todos, completedTodos, notCompletedTodos }) => {
     });
 
     setStringLeft(() => {
-      if (tasksLeft === 1) {
+      if (left === 1) {
         return "zadanie";
       } else if (
         changingNumber === 2 ||
@@ -76,7 +79,7 @@ const Countdown = ({ todos, completedTodos, notCompletedTodos }) => {
         return "zadania";
       } else return "zadań";
     });
-  }, [tasksLeft]);
+  }, [notCompletedTodos]);
 
   return (
     <>

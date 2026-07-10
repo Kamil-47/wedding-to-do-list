@@ -183,18 +183,20 @@ const Personalize = ({
   const pickPhoto = (id, photo) => {
     setInnerIndex(id);
     setInnerPhoto(photo);
+    setFile(null);
+    setFileName("Nie wybrano pliku");
 
     setGallery(
       gallery.map((picture) =>
-        picture.id === id ? { ...picture, picked: true } : picture
-      )
+        picture.id === id ? { ...picture, picked: true } : picture,
+      ),
     );
   };
   const handleBlur = () => {
     setGallery(
       gallery.map((picture) =>
-        picture.id === innerIndex ? { ...picture, picked: false } : picture
-      )
+        picture.id === innerIndex ? { ...picture, picked: false } : picture,
+      ),
     );
   };
 
@@ -210,17 +212,11 @@ const Personalize = ({
         {
           method: "POST",
           body: formData,
-        }
+        },
       ).then((r) => r.json());
       setInnerPhoto(results.secure_url);
-
-      console.log(results);
-      console.log(innerPhoto);
       setDragged(false);
     };
-    if (dragged) {
-      handleOnSubmitAfterDrag();
-    }
 
     const handleOnSubmit = async (e) => {
       const formData = new FormData();
@@ -233,21 +229,24 @@ const Personalize = ({
         {
           method: "POST",
           body: formData,
-        }
+        },
       ).then((r) => r.json());
-      setInnerPhoto(results.secure_url);
-
-      console.log(results);
-      console.log(innerPhoto);
+      setBackgroundPhoto(results.secure_url);
+      setSiteTitle(titleValue);
+      setDate(dateValue);
+      setIsActive(false);
     };
-    if (!dragged) {
-      handleOnSubmit();
-    }
 
-    setBackgroundPhoto(innerPhoto);
-    setSiteTitle(titleValue);
-    setDate(dateValue);
-    setIsActive(false);
+    if (dragged) {
+      handleOnSubmitAfterDrag();
+    } else if (file) {
+      handleOnSubmit();
+    } else {
+      setBackgroundPhoto(innerPhoto);
+      setSiteTitle(titleValue);
+      setDate(dateValue);
+      setIsActive(false);
+    }
   };
 
   const handleOnChange = (e) => {
@@ -257,54 +256,6 @@ const Personalize = ({
     }
     const file = e.target.files[0];
     setFileName(file.name);
-
-    //! Preview
-    // const file = new FileReader();
-    // file.onload = function () {
-    //   setPreview(file.result);
-    // };
-    // file.readAsDataURL(target.files[0]);
-    // console.log(file);
-  };
-
-  const verify = () => {
-    const afterDrag = async (e) => {
-      const formData = new FormData();
-      formData.append("file", acceptedFiles[0]);
-      formData.append("upload_preset", "wedding_preset");
-      formData.append("api_key", import.meta.env.VITE_CLOUDINARY_API_KEY);
-
-      const results = await fetch(
-        "https://api.cloudinary.com/v1_1/depyn3xkg/image/upload",
-        {
-          method: "POST",
-          body: formData,
-        }
-      ).then((r) => r.json());
-      setInnerPhoto(results.secure_url);
-    };
-    if (dragged) {
-      afterDrag();
-    }
-
-    const afterPick = async (e) => {
-      const formData = new FormData();
-      formData.append("file", file);
-      formData.append("upload_preset", "wedding_preset");
-      formData.append("api_key", import.meta.env.VITE_CLOUDINARY_API_KEY);
-
-      const results = await fetch(
-        "https://api.cloudinary.com/v1_1/depyn3xkg/image/upload",
-        {
-          method: "POST",
-          body: formData,
-        }
-      ).then((r) => r.json());
-      setInnerPhoto(results.secure_url);
-    };
-    if (!dragged) {
-      afterPick();
-    }
   };
 
   const galleryList = gallery.map((picture) => (
@@ -450,13 +401,6 @@ const Personalize = ({
                 {fileName}
               </span>
             </div>
-
-            <button
-              className="flex justify-center mx-auto mb-4 py-1 px-3 rounded-sm border-2 border-button-pink bg-[#F26D89] hover:bg-white hover:border-button-pink hover:text-[#F26D89] uppercase text-white transition text-[12px] "
-              onClick={verify}
-            >
-              potwierdź
-            </button>
           </div>
 
           <button

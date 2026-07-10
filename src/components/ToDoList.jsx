@@ -46,7 +46,6 @@ const ToDoList = ({
 
   const loadData = () => {
     setTodos(defaultTasks);
-    updateMovingTodos(notCompletedTodos);
     setOpenedList(true);
   };
 
