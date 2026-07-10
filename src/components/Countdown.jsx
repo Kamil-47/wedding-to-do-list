@@ -25,7 +25,7 @@ const Countdown = ({ todos, completedTodos, notCompletedTodos }) => {
 
   const [date, setDate] = useState(() => {
     const localDate = localStorage.getItem("date");
-    return localDate ? JSON.parse(localDate) : "2025-01-30";
+    return localDate ? JSON.parse(localDate) : "2026-08-18";
   });
   useEffect(() => {
     localStorage.setItem("date", JSON.stringify(date));
